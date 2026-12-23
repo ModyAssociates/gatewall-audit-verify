@@ -1,0 +1,41 @@
+{
+  "name": "@gatewall/audit-verify",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline cryptographic verifier for SHA-256 hash-chained Cloudflare R2 zero-PII age-verification NDJSON audit logs.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "gatewall-audit-verify": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/verify.test.mjs"
+  },
+  "keywords": [
+    "gatewall",
+    "cloudflare-r2",
+    "cloudflare-workers",
+    "sha256",
+    "hash-chain",
+    "audit-log",
+    "ndjson",
+    "zero-pii",
+    "age-verification",
+    "tamper-evident"
+  ],
+  "author": "Gatewall Engineering <vishalmody@gatewall.io> (https://gatewall.io)",
+  "license": "MIT",
+  "homepage": "https://gatewall.io/guides/tamper-evident-sha256-audit-logs-cloudflare-r2",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ModyAssociates/gatewall-audit-verify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ModyAssociates/gatewall-audit-verify/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
